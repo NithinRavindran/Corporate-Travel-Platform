@@ -83,7 +83,6 @@ This portfolio explores how a corporate travel management platform could bring t
     <td width="50%">
       <h3>📊 Spend intelligence</h3>
       <p>Distinct actual, committed, estimated, forecast and budget views, with explainable policy insights.</p>
-      <a href="analytics/spend-forecasting-and-policy-insights.md">Explore spend insights →</a>
     </td>
   </tr>
 </table>
@@ -104,7 +103,6 @@ Approval of a travel request is not the same as supplier booking confirmation. T
 
 The reporting model distinguishes financial states before showing variance or trends. Forecasts remain estimates; they do not replace the finance system of record or silently change policy.
 
-[Read spend forecasting and policy insights](analytics/spend-forecasting-and-policy-insights.md)
 
 ## ⌘ Product documentation
 
@@ -115,7 +113,6 @@ The reporting model distinguishes financial states before showing variance or tr
 | **Requirements** | PRD, functional requirements, user stories and acceptance criteria | [Requirements →](requirements/) |
 | **Workflows** | Request / approval, policy, booking, multi-city and mobile journeys | [Workflow docs →](workflows/) |
 | **Integrations** | Enterprise integration landscape and design questions | [Integration docs →](integrations/) |
-| **Analytics** | Metrics catalogue, event tracking and spend forecasting | [Analytics docs →](analytics/) |
 | **Delivery** | Outcome-oriented roadmap and release sequencing | [Roadmap →](delivery/roadmap.md) |
 | **Governance** | Product risks and control considerations | [Governance docs →](governance/) |
 | **Templates** | Reusable product decision artefacts | [Templates →](templates/) |
@@ -130,8 +127,6 @@ The reporting model distinguishes financial states before showing variance or tr
 - [Acceptance criteria](requirements/acceptance-criteria.md)
 - [Travel request and approval](workflows/travel-request-and-approval.md)
 - [Supplier integration overview](integrations/integration-overview.md)
-- [Product metrics catalogue](analytics/metrics-catalogue.md)
-- [Event tracking plan](analytics/event-tracking-plan.md)
 - [Product roadmap](delivery/roadmap.md)
 - [Risk register](governance/risk-register.md)
 
@@ -152,7 +147,6 @@ This measure should be interpreted alongside traveller satisfaction, booking rel
 | Improve financial visibility | Forecast variance and accuracy; cost allocation completeness |
 | Improve service operations | Service resolution time; support contacts per trip |
 
-Final metric definitions, denominators, eligibility rules, baselines and targets must be agreed before reporting. See the [metrics catalogue](analytics/metrics-catalogue.md).
 
 ## ◇ Product principles
 
@@ -171,8 +165,6 @@ Final metric definitions, denominators, eligibility rules, baselines and targets
 2. Review [personas](discovery/personas.md) and the [research plan](discovery/research-plan.md) to understand discovery assumptions.
 3. Follow the [request and approval](workflows/travel-request-and-approval.md) and [policy engine](workflows/policy-engine.md) workflows.
 4. Explore the [booking lifecycle](workflows/booking-lifecycle.md) and [integration landscape](integrations/integration-overview.md).
-5. Review [mobile trip management](workflows/mobile-trip-management.md) and [spend intelligence](analytics/spend-forecasting-and-policy-insights.md).
-6. Finish with the [roadmap](delivery/roadmap.md), [metrics](analytics/metrics-catalogue.md) and [risk register](governance/risk-register.md).
 
 ## ◌ Portfolio disclosure & responsible use
 
