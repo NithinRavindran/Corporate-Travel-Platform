@@ -23,6 +23,20 @@
 
 ---
 
+## Recruiter case-study snapshot
+
+**Product problem:** travellers and operations teams need a reliable view of the difference between an internally approved request and a supplier-confirmed booking.
+
+**Key product decision:** model request approval, supplier booking, ticketing and cancellation as separate states; reconcile uncertain supplier outcomes before retrying a create request.
+
+**Inspect first:** [Product decision record](case-study/product-decision-record.md) · [PRD](requirements/PRD.md) · [Booking lifecycle](workflows/booking-lifecycle.md) · [Integration overview](integrations/integration-overview.md)
+
+**MVP boundary:** policy evaluation, approval routing, idempotent booking initiation, transparent status and reconciliation queue. Advanced forecasting and AI recommendations are later-phase candidates.
+
+**Evidence note:** this is a reconstructed portfolio case study, not a claim that this exact product was launched or that the illustrative decisions produced measured results.
+
+---
+
 ## ✦ Product overview
 
 Corporate travel involves more than finding a flight or hotel. Employees, travel arrangers, approvers, operations teams and finance stakeholders need a connected experience with clear controls and reliable status across the entire trip lifecycle.
